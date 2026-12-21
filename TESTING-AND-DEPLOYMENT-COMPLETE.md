@@ -331,7 +331,7 @@ vercel ls
 4. Update scripts if needed
 
 ### Medium-term (Next Week):
-1. Test on Nicole's laptop (fresh install)
+1. Test on a second laptop (fresh install)
 2. Gather feedback on documentation clarity
 3. Create video tutorial
 4. Prepare for client testing
