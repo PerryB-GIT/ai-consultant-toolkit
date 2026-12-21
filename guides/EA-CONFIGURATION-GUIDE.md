@@ -199,11 +199,11 @@ You: Check my email and summarize anything urgent
 EA: Checking your Gmail... You have 7 unread messages:
 
     🔴 URGENT:
-    - Hannah Zeng (Eyam Health) - Payment confirmation needed (2 hours ago)
+    - Morgan Lee (Acme Health) - Payment confirmation needed (2 hours ago)
 
     🟡 Needs Response:
-    - Jessica Schaefer - Meeting reschedule request (yesterday)
-    - Steve Badelt - AWS setup question (3 days ago)
+    - Taylor Reed - Meeting reschedule request (yesterday)
+    - Alex Kim - AWS setup question (3 days ago)
 
     ✅ FYI Only:
     - GitHub notifications (4 messages)
@@ -238,11 +238,11 @@ EA: Here's your week ahead:
 
     📅 Monday (Today):
     - 10:00 AM - Team standup (30 min)
-    - 2:00 PM - Client discovery: Jessica Schaefer (1 hour)
+    - 2:00 PM - Client discovery: Taylor Reed (1 hour)
 
     📅 Tuesday:
     - 9:00 AM - AWS optimization review (1 hour)
-    - 3:00 PM - Nicole onboarding call (45 min)
+    - 3:00 PM - New client onboarding call (45 min)
 
     📅 Wednesday:
     - All clear - great day for deep work!
@@ -280,7 +280,7 @@ EA: Here are your active tasks:
     - Review Q1 financials (Priority: High)
 
     🟡 THIS WEEK:
-    - Update project proposal for Jessica (In Progress)
+    - Update project proposal for Taylor (In Progress)
     - Set up AWS budget alerts (Not Started)
 
     🟢 UPCOMING:
@@ -317,7 +317,7 @@ EA: Cloud Cost Summary (February 2026):
     ☁️ AWS (3 profiles):
     - Default: $42.18
     - Support Forge: $28.50
-    - Sweetmeadow: $8.32
+    - Client project: $8.32
     Total: $79.00 (under $100 budget ✅)
 
     ☁️ Google Cloud:
@@ -446,7 +446,7 @@ You: Good morning
 
 EA: [Provides automatic briefing with email, calendar, tasks, priorities]
 
-You: Let's start with the urgent email from Hannah
+You: Let's start with the urgent email from Morgan
 
 EA: [Drafts response, sends after your approval]
 
@@ -454,7 +454,7 @@ You: Block 2 hours for the proposal work
 
 EA: [Finds available time, creates calendar block]
 
-You: Remind me to follow up with Jessica tomorrow
+You: Remind me to follow up with Taylor tomorrow
 
 EA: [Creates reminder task with notification]
 ```
@@ -598,10 +598,10 @@ Too formal → Change to:
 
 Now that your EA is set up, you can create custom skills for your specific business needs.
 
-**Examples from real users:**
-- Steve Badelt: Custom Salesforce integration skill
-- Nicole Leiter: Website management and client portal skill
-- Jessica Schaefer: Real estate CMA and ROI analysis skill
+**Examples of custom skills:**
+- A Salesforce integration skill
+- A website management and client portal skill
+- A real estate CMA and ROI analysis skill
 
 **Continue to:** [Custom Skills Creation Walkthrough](./CUSTOM-SKILLS-WALKTHROUGH.md)
 

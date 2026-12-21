@@ -21,9 +21,9 @@ By the end of this walkthrough, you'll be able to:
 
 Before we build, let's see what others have created:
 
-### Example 1: Steve's Salesforce Integration Skill
+### Example 1: A Salesforce Integration Skill
 
-**Problem:** Steve needed to connect Claude Code directly to Salesforce to avoid Zapier limitations and costs.
+**Problem:** A sales consultant needed to connect Claude Code directly to Salesforce to avoid Zapier limitations and costs.
 
 **Solution:** Custom skill that:
 - Queries Salesforce objects (Accounts, Contacts, Opportunities)
@@ -31,11 +31,11 @@ Before we build, let's see what others have created:
 - Generates reports from Salesforce data
 - Syncs with other business tools
 
-**Result:** Eliminated $700-800/year in HostGator costs, direct API access, better security.
+**Result:** Removed a recurring integration cost, direct API access, better security.
 
-### Example 2: Nicole's Website Management Skill
+### Example 2: A Website Management Skill
 
-**Problem:** Nicole needed to streamline managing client websites and content updates.
+**Problem:** A web developer needed to streamline managing client websites and content updates.
 
 **Solution:** Custom skill that:
 - Deploys website changes via AWS Amplify
@@ -43,11 +43,11 @@ Before we build, let's see what others have created:
 - Runs automated QA checks
 - Manages DNS and SSL certificates
 
-**Result:** Reduced site management time by 80%, faster client deliveries.
+**Result:** Much less time spent on site management, faster client deliveries.
 
-### Example 3: Jessica's Real Estate ROI Skill
+### Example 3: A Real Estate ROI Skill
 
-**Problem:** Jessica (luxury real estate agent) needed custom ROI analysis for high-net-worth clients.
+**Problem:** A real estate agent needed custom ROI analysis for high-net-worth clients.
 
 **Solution:** Custom skill that:
 - Analyzes property comparables (CMA)
@@ -174,18 +174,18 @@ When this skill is invoked:
 
 ## Example Usage
 
-**User:** "Onboard new client Jessica Schaefer"
+**User:** "Onboard new client Taylor Reed"
 
-**EA:** "I'll help you onboard Jessica. Let me gather some details:
+**EA:** "I'll help you onboard Taylor. Let me gather some details:
 
-1. What's the company name? [Russ Lyon Sotheby's]
+1. What's the company name? [Acme Realty]
 2. What type of project? [Real Estate Marketing Website]
 3. Timeline? [6 weeks, launch by April 1]
-4. Budget? [$8,000]
-5. Key stakeholders? [Jessica (decision maker), IT team for CRM integration]
+4. Budget? [budget amount]
+5. Key stakeholders? [Taylor (decision maker), IT team for CRM integration]
 
 Perfect! I'm setting up:
-✅ Drive folder: Clients/Jessica Schaefer/Real Estate Marketing Website
+✅ Drive folder: Clients/Taylor Reed/Real Estate Marketing Website
 ✅ Subfolders: Contracts, Deliverables, Communications, Assets
 ✅ Project tracker spreadsheet with timeline and budget
 ✅ Kickoff meeting: Next Tuesday 2pm
@@ -464,7 +464,7 @@ Automates deployment to AWS Amplify, S3/CloudFront, or Vercel.
 
 ## Example Usage
 "Deploy homebasevet.com to staging"
-"Push sweetmeadow-bakery.com to production"
+"Push example-bakery.com to production"
 "Run QA on platorum.com before deploying"
 ```
 
@@ -571,7 +571,7 @@ Include 3-5 realistic examples in SKILL.md:
 ## Example Conversations
 
 ### Example 1: Full Onboarding
-User: "Onboard Jessica Schaefer for website project"
+User: "Onboard Taylor Reed for website project"
 EA: [Shows full workflow]
 
 ### Example 2: Partial Setup
@@ -711,7 +711,6 @@ Look for patterns you can adapt for your needs.
 - **MCP Documentation:** https://modelcontextprotocol.io
 - **Claude Code Docs:** https://docs.anthropic.com/claude-code
 - **Perry's Skills:** 82+ production skills in `~/.claude/skills/`
-- **Real Examples:** Fathom transcripts with Nicole and Steve
 
 ---
 

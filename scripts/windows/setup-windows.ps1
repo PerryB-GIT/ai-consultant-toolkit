@@ -10,7 +10,7 @@
 
 .PARAMETER SkillsRepoUrl
     HTTPS URL of the client's private skills repo. Defaults to the Support Forge template.
-    Example: https://github.com/PerryB-GIT/eyam-toolkit.git
+    Example: https://github.com/your-org/client-toolkit.git
 
 .EXAMPLE
     .\setup-windows.ps1
@@ -21,7 +21,7 @@
     Run with specific session ID from dashboard
 
 .EXAMPLE
-    .\setup-windows.ps1 -SkillsRepoUrl "https://github.com/PerryB-GIT/eyam-toolkit.git"
+    .\setup-windows.ps1 -SkillsRepoUrl "https://github.com/your-org/client-toolkit.git"
     Run with a client-specific skills repo
 #>
 #Requires -RunAsAdministrator
